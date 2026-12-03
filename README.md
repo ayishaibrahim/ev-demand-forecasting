@@ -41,6 +41,15 @@ Forecast electric vehicle (EV) demand in India and estimate where charging infra
 Highest-demand states in the data: Kerala, Tamil Nadu, Rajasthan, Delhi and Andhra Pradesh.
 The lowest demand is in the north-eastern states and island territories.
 
+### Forecast output
+![Forecast](images/forecast_plot.png.png)
+
+### DBSCAN demand classification
+![DBSCAN demand classification](images/dbscan_demand_classification.png.png)
+
+### State-wise results
+![DBSCAN results](images/dbscan_results_table.png.png)
+
 ## Limitations
 - The series is short and the test set is the final 20% of it, so results may not generalise.
 - Charging station estimates depend on the assumed charging frequency and station capacity.
